@@ -1,0 +1,11 @@
+date,product,quantity,price,customer,region
+2024-01-15,Chai Latte,5,4.50,John Smith,North
+2024-01-15,Masala Chai,3,3.75,Sarah Johnson,South
+2024-01-16,Chai Latte,8,4.50,Mike Chen,East
+2024-01-16,Green Tea,2,3.00,Emma Wilson,West
+2024-01-17,Masala Chai,6,3.75,Alex Brown,North
+2024-01-17,Chai Latte,4,4.50,Lisa Anderson,South
+2024-01-18,Green Tea,7,3.00,David Lee,East
+2024-01-18,Masala Chai,5,3.75,Rachel Davis,West
+2024-01-19,Chai Latte,9,4.50,James Wilson,North
+2024-01-19,Green Tea,3,3.00,Maria Garcia,South
